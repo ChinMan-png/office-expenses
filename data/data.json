@@ -1,0 +1,260 @@
+{
+  "employees": [
+    {
+      "login": "ivanov",
+      "password": "12345",
+      "full_name": "Иванов Иван Иванович",
+      "birth_date": "15.03.1995",
+      "gender": "Мужской",
+      "department": "Отдел ИТ",
+      "role": "Сотрудник",
+      "registered_date": "01.05.2026"
+    },
+    {
+      "login": "petrova",
+      "password": "12345",
+      "full_name": "Петрова Анна Сергеевна",
+      "birth_date": "22.07.1998",
+      "gender": "Женский",
+      "department": "Отдел аналитики",
+      "role": "Сотрудник",
+      "registered_date": "05.05.2026"
+    },
+    {
+      "login": "sidorov",
+      "password": "12345",
+      "full_name": "Сидоров Алексей Петрович",
+      "birth_date": "10.11.1992",
+      "gender": "Мужской",
+      "department": "Отдел ИТ",
+      "role": "Руководитель отдела",
+      "registered_date": "01.05.2026"
+    },
+    {
+      "login": "buhgalter",
+      "password": "12345",
+      "full_name": "Смирнова Ольга Викторовна",
+      "birth_date": "05.06.1987",
+      "gender": "Женский",
+      "department": "Бухгалтерия",
+      "role": "Бухгалтер",
+      "registered_date": "01.05.2026"
+    }
+  ],
+  "director": {
+    "login": "director",
+    "password": "12345",
+    "full_name": "Кузнецов Дмитрий Александрович",
+    "birth_date": "12.01.1978",
+    "gender": "Мужской",
+    "role": "Директор",
+    "registered_date": "01.05.2026"
+  },
+  "departments": [
+    "Отдел ИТ",
+    "Отдел аналитики",
+    "Отдел рекламы",
+    "Отдел найма",
+    "Бухгалтерия"
+  ],
+  "purchases": [
+    {
+      "id": 1748456789,
+      "employee": "Иванов Иван Иванович",
+      "department": "Отдел ИТ",
+      "expense_type": "Канцелярия",
+      "amount": 2450.0,
+      "description": "Покупка бумаги А4, ручек и папок для офиса",
+      "date": "25.05.2026 14:30",
+      "status": "Подтверждено",
+      "receipt_path": "",
+      "comment": ""
+    },
+    {
+      "id": 1748461234,
+      "employee": "Петрова Анна Сергеевна",
+      "department": "Отдел аналитики",
+      "expense_type": "Программное обеспечение",
+      "amount": 12500.0,
+      "description": "Подписка на ChatGPT Team на 6 месяцев",
+      "date": "26.05.2026 09:15",
+      "status": "Подтверждено",
+      "receipt_path": "",
+      "comment": ""
+    },
+    {
+      "id": 1780082031713,
+      "employee": "Кузнецов Дмитрий Александрович",
+      "department": null,
+      "expense_type": "Канцелярия",
+      "amount": 3000.0,
+      "description": "Карандашики",
+      "comment": "Нужно срочно заполнить стаканчики",
+      "date": "30.05.2026 02:13",
+      "status": "Подтверждено",
+      "receipt_path": ""
+    }
+  ],
+  "norms": [
+    {
+      "id": 4,
+      "department": "Отдел аналитики",
+      "expense_type": "Программное обеспечение",
+      "limit": 35000,
+      "previous_balance": 8000,
+      "used": 12500.0,
+      "month": 5,
+      "year": 2026
+    },
+    {
+      "id": 5,
+      "department": "Отдел рекламы",
+      "expense_type": "Канцелярия",
+      "limit": 12000,
+      "previous_balance": 0,
+      "used": 0.0,
+      "month": 5,
+      "year": 2026
+    },
+    {
+      "id": 1779994718,
+      "department": "Отдел ИТ",
+      "expense_type": "Программное обеспечение",
+      "limit": 15000.0,
+      "previous_balance": 0,
+      "used": 0.0,
+      "month": 5,
+      "year": 2026
+    },
+    {
+      "id": 1779994724,
+      "department": "Отдел ИТ",
+      "expense_type": "Хозяйственные товары",
+      "limit": 15000.0,
+      "previous_balance": 0,
+      "used": 0.0,
+      "month": 5,
+      "year": 2026
+    },
+    {
+      "id": 1779994730,
+      "department": "Отдел ИТ",
+      "expense_type": "Оборудование",
+      "limit": 15000.0,
+      "previous_balance": 0,
+      "used": 0.0,
+      "month": 5,
+      "year": 2026
+    },
+    {
+      "id": 1779994734,
+      "department": "Отдел ИТ",
+      "expense_type": "Другое",
+      "limit": 15000.0,
+      "previous_balance": 0,
+      "used": 0.0,
+      "month": 5,
+      "year": 2026
+    },
+    {
+      "id": 1780026841,
+      "department": "Отдел ИТ",
+      "expense_type": "Обучение и сертификация",
+      "limit": 14000.0,
+      "previous_balance": 0,
+      "used": 0.0,
+      "month": 5,
+      "year": 2026
+    },
+    {
+      "id": 1780035634,
+      "department": "Отдел ИТ",
+      "expense_type": "Канцелярия",
+      "limit": 15000.0,
+      "previous_balance": 0,
+      "used": 2450.0,
+      "month": 5,
+      "year": 2026
+    },
+    {
+      "id": 1780082622512,
+      "department": "Отдел аналитики",
+      "expense_type": "Программное обеспечение",
+      "limit": 35000,
+      "previous_balance": 30500.0,
+      "used": 0.0,
+      "month": 6,
+      "year": 2026
+    },
+    {
+      "id": 1780082622513,
+      "department": "Отдел рекламы",
+      "expense_type": "Канцелярия",
+      "limit": 12000,
+      "previous_balance": 12000.0,
+      "used": 0.0,
+      "month": 6,
+      "year": 2026
+    },
+    {
+      "id": 1780082622514,
+      "department": "Отдел ИТ",
+      "expense_type": "Программное обеспечение",
+      "limit": 15000.0,
+      "previous_balance": 15000.0,
+      "used": 0.0,
+      "month": 6,
+      "year": 2026
+    },
+    {
+      "id": 1780082622515,
+      "department": "Отдел ИТ",
+      "expense_type": "Хозяйственные товары",
+      "limit": 15000.0,
+      "previous_balance": 15000.0,
+      "used": 0.0,
+      "month": 6,
+      "year": 2026
+    },
+    {
+      "id": 1780082622516,
+      "department": "Отдел ИТ",
+      "expense_type": "Оборудование",
+      "limit": 15000.0,
+      "previous_balance": 15000.0,
+      "used": 0.0,
+      "month": 6,
+      "year": 2026
+    },
+    {
+      "id": 1780082622518,
+      "department": "Отдел ИТ",
+      "expense_type": "Другое",
+      "limit": 15000.0,
+      "previous_balance": 15000.0,
+      "used": 0.0,
+      "month": 6,
+      "year": 2026
+    },
+    {
+      "id": 1780082622519,
+      "department": "Отдел ИТ",
+      "expense_type": "Обучение и сертификация",
+      "limit": 14000.0,
+      "previous_balance": 14000.0,
+      "used": 0.0,
+      "month": 6,
+      "year": 2026
+    },
+    {
+      "id": 1780082622520,
+      "department": "Отдел ИТ",
+      "expense_type": "Канцелярия",
+      "limit": 15000.0,
+      "previous_balance": 12550.0,
+      "used": 0.0,
+      "month": 6,
+      "year": 2026
+    }
+  ]
+}
